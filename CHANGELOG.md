@@ -6,6 +6,10 @@ All notable changes to this integration are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.5.4] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [2.5.3] - 2026-11-16
 
 - Maintenance release, no functional change.
@@ -126,7 +130,8 @@ First public release.
 
 - Poll_frequency en millisecondes, valeurs acceptées par Gladys
 
-[Unreleased]: https://github.com/prohand/gladys-programmetele/compare/v2.5.3...HEAD
+[Unreleased]: https://github.com/prohand/gladys-programmetele/compare/v2.5.4...HEAD
+[2.5.4]: https://github.com/prohand/gladys-programmetele/compare/v2.5.3...v2.5.4
 [2.5.3]: https://github.com/prohand/gladys-programmetele/compare/v2.5.2...v2.5.3
 [2.5.2]: https://github.com/prohand/gladys-programmetele/compare/v2.5.1...v2.5.2
 [2.5.1]: https://github.com/prohand/gladys-programmetele/compare/v2.5.0...v2.5.1
